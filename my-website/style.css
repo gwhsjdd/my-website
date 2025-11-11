@@ -1,25 +1,17 @@
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
-  background-color: #f7f7f7;
-  margin-top: 50px;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* Changed background color */
+    text-align: center;
+    padding: 50px;
+}
+
+header h1 {
+    color: #ff4500; /* Changed header color */
 }
 
 button {
-  background-color: #4CAF50;
-  color: white;
-  padding: 15px 25px;
-  font-size: 20px;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #45a049;
-}
-
-#score, #timer {
-  font-size: 24px;
-  margin-top: 20px;
+    font-size: 20px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
 }
